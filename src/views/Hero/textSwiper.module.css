@@ -1,0 +1,83 @@
+.swiperWrapper {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  height: 36px;
+}
+
+.swiper {
+  width: 100%;
+  text-align: left;
+  overflow: hidden !important;
+  position: relative;
+  height: 36px;
+}
+
+/* Ensure slides don't overlap */
+.swiper :global(.swiper-slide) {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  overflow: hidden !important;
+  position: relative;
+  box-sizing: border-box;
+  height: 36px !important;
+}
+
+.swiper :global(.swiper-wrapper) {
+  display: flex;
+  flex-direction: column;
+  transition-timing-function: ease-in-out;
+}
+
+/* Text styling with proper spacing */
+.swiper :global(.swiper-slide) p {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
+  box-sizing: border-box;
+}
+
+/* sm: text-[32px] */
+@media screen and (min-width: 640px) {
+  .swiperWrapper {
+    height: 42px;
+  }
+  .swiper {
+    height: 42px;
+  }
+  .swiper :global(.swiper-slide) {
+    height: 42px !important;
+  }
+}
+
+/* md: text-[40px] */
+@media screen and (min-width: 768px) {
+  .swiperWrapper {
+    height: 52px;
+  }
+  .swiper {
+    height: 52px;
+  }
+  .swiper :global(.swiper-slide) {
+    height: 52px !important;
+  }
+}
+
+/* lg: text-[48px] */
+@media screen and (min-width: 1024px) {
+  .swiperWrapper {
+    height: 60px;
+  }
+  .swiper {
+    height: 60px;
+  }
+  .swiper :global(.swiper-slide) {
+    height: 60px !important;
+  }
+}

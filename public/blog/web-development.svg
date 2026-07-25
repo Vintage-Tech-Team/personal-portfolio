@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0820"/>
+      <stop offset="1" stop-color="#070512"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="0.8" cy="0.25" r="0.55">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="0.15" cy="0.85" r="0.5">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#22d3ee" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#g1)"/>
+  <rect width="1200" height="675" fill="url(#g2)"/>
+  <g font-family="Menlo, monospace" font-weight="700">
+    <text x="760" y="330" font-size="160" fill="#22d3ee" fill-opacity="0.5">&lt;/&gt;</text>
+    <text x="800" y="450" font-size="56" fill="#a78bfa" fill-opacity="0.45">{ }</text>
+  </g>
+  <text x="80" y="300" font-family="Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#ffffff">Web</text>
+  <text x="80" y="370" font-family="Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#67e8f9">Development</text>
+  <text x="80" y="450" font-family="Menlo, monospace" font-size="22" letter-spacing="5" fill="#8b8da3">NEXT.JS · REACT · TYPESCRIPT</text>
+</svg>

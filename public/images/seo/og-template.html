@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OG Image Template</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;600&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html {
+        background: #08061a;
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        width: 1200px;
+        height: 100vh;
+        min-height: 630px;
+        font-family: "IBM Plex Sans", sans-serif;
+        background: #08061a;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        overflow: hidden;
+        position: relative;
+        box-sizing: border-box;
+      }
+      .grid-bg {
+        position: absolute;
+        inset: 0;
+        background-image: linear-gradient(
+            rgba(167, 139, 250, 0.05) 1px,
+            transparent 1px
+          ),
+          linear-gradient(90deg, rgba(34, 211, 238, 0.05) 1px, transparent 1px);
+        background-size: 48px 48px;
+        z-index: 0;
+      }
+      .glow-cyan {
+        position: absolute;
+        top: -180px;
+        left: -120px;
+        width: 560px;
+        height: 560px;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(34, 211, 238, 0.16) 0%,
+          transparent 65%
+        );
+        z-index: 0;
+      }
+      .glow-violet {
+        position: absolute;
+        bottom: -200px;
+        right: -120px;
+        width: 600px;
+        height: 600px;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(167, 139, 250, 0.15) 0%,
+          transparent 65%
+        );
+        z-index: 0;
+      }
+      .container {
+        padding: 0 90px;
+        position: relative;
+        z-index: 1;
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 15px;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: #67e8f9;
+        border: 1px solid rgba(34, 211, 238, 0.35);
+        background: rgba(34, 211, 238, 0.08);
+        border-radius: 999px;
+        padding: 10px 22px;
+        margin-bottom: 34px;
+      }
+      .dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: #4ade80;
+      }
+      h1 {
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 84px;
+        font-weight: 700;
+        line-height: 1.05;
+        margin: 0 0 18px 0;
+        letter-spacing: -2px;
+      }
+      h1 .accent {
+        background: linear-gradient(90deg, #22d3ee 0%, #a78bfa 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .subtitle {
+        font-size: 30px;
+        font-weight: 600;
+        color: #d1d5db;
+        margin-bottom: 40px;
+      }
+      .subtitle .sep {
+        color: #22d3ee;
+        margin: 0 14px;
+      }
+      .stats {
+        display: flex;
+        gap: 56px;
+        margin-bottom: 44px;
+      }
+      .stat .value {
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 40px;
+        font-weight: 700;
+        background: linear-gradient(90deg, #22d3ee 0%, #a78bfa 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .stat .label {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 14px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: #9ca3af;
+        margin-top: 4px;
+      }
+      .expertise {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .tag {
+        background: rgba(255, 255, 255, 0.05);
+        padding: 10px 20px;
+        border-radius: 999px;
+        font-size: 18px;
+        color: #d1d5db;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+      }
+      .url {
+        position: absolute;
+        bottom: 36px;
+        right: 90px;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 19px;
+        color: #67e8f9;
+        z-index: 1;
+      }
+      .accent-line {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: linear-gradient(90deg, #22d3ee 0%, #a78bfa 60%, transparent 100%);
+        z-index: 2;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="accent-line"></div>
+    <div class="grid-bg"></div>
+    <div class="glow-cyan"></div>
+    <div class="glow-violet"></div>
+    <div class="container">
+      <div class="badge"><span class="dot"></span>Available for work</div>
+      <h1>Hammad <span class="accent">ul Hasan</span></h1>
+      <div class="subtitle">
+        Senior Full-Stack Engineer<span class="sep">·</span>Agentic AI Systems
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <div class="value">5+</div>
+          <div class="label">Years Experience</div>
+        </div>
+        <div class="stat">
+          <div class="value">20K+</div>
+          <div class="label">AI Messages Daily</div>
+        </div>
+        <div class="stat">
+          <div class="value">163M+</div>
+          <div class="label">Records at Scale</div>
+        </div>
+      </div>
+      <div class="expertise">
+        <span class="tag">Claude Agent SDK</span>
+        <span class="tag">OpenAI Agents SDK</span>
+        <span class="tag">MCP</span>
+        <span class="tag">Next.js</span>
+        <span class="tag">AWS</span>
+        <span class="tag">PostgreSQL</span>
+      </div>
+    </div>
+    <div class="url">hammadulhasan.com</div>
+  </body>
+</html>

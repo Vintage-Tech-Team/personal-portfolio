@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0820"/>
+      <stop offset="1" stop-color="#070512"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="0.8" cy="0.25" r="0.55">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="0.15" cy="0.85" r="0.5">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#22d3ee" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#g1)"/>
+  <rect width="1200" height="675" fill="url(#g2)"/>
+  <g fill="#22d3ee" fill-opacity="0.35">
+    <rect x="780" y="400" width="70" height="60" rx="8"/>
+    <rect x="870" y="340" width="70" height="120" rx="8"/>
+    <rect x="960" y="270" width="70" height="190" rx="8" fill="#a78bfa" fill-opacity="0.4"/>
+  </g>
+  <path d="M 790 360 L 900 290 L 980 230" stroke="#22d3ee" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M 960 225 L 985 228 L 975 252 z" fill="#22d3ee"/>
+  <text x="80" y="300" font-family="Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#ffffff">Career &amp;</text>
+  <text x="80" y="370" font-family="Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#67e8f9">Growth</text>
+  <text x="80" y="450" font-family="Menlo, monospace" font-size="22" letter-spacing="5" fill="#8b8da3">ENGINEERING CAREERS · MENTORSHIP</text>
+</svg>

@@ -1,0 +1,1881 @@
+[
+  {
+    "id": "project_0",
+    "type": "project",
+    "title": "WisePelican (Mavric)",
+    "content": "WisePelican is a cutting-edge platform designed for real estate professionals to create, customize, and distribute high-quality marketing postcards. Built with AngularJS for a dynamic frontend and Node.js for a scalable backend, the platform integrates MongoDB to manage large datasets efficiently. Users can design postcards using ChiliFX for advanced template customization, ensuring brand consistency. The platform emphasizes performance, with optimized rendering for quick previews and seamless editing. Monetization is streamlined via Stripe for secure payment processing and FreshBooks for automated invoicing and accounting. PostHog provides robust analytics, enabling users to track engagement and refine campaigns. Ideal for realtors and agencies, WisePelican simplifies marketing workflows while delivering measurable ROI through data-driven insights.",
+    "summary": "Innovative platform for creating customizable real estate postcards with a focus on performance and seamless user experience.",
+    "tags": [
+      "Frontend",
+      "Backend",
+      "Full Stack",
+      "AngularJS",
+      "Node.js",
+      "MongoDB",
+      "Stripe",
+      "FreshBooks",
+      "PostHog",
+      "ChiliFX",
+      "AWS",
+      "AWS Cognito",
+      "AWS S3",
+      "AWS Lambda",
+      "AWS CloudFormation",
+      "AWS CloudFront",
+      "OpenAI",
+      "OpenAI Agents SDK"
+    ],
+    "metadata": {
+      "year": 2024,
+      "category": [
+        "Frontend",
+        "Backend",
+        "Full Stack"
+      ],
+      "technologies": [
+        "AngularJS",
+        "Node.js",
+        "MongoDB",
+        "Stripe",
+        "FreshBooks",
+        "PostHog",
+        "ChiliFX",
+        "AWS",
+        "AWS Cognito",
+        "AWS S3",
+        "AWS Lambda",
+        "AWS CloudFormation",
+        "AWS CloudFront",
+        "OpenAI",
+        "OpenAI Agents SDK"
+      ],
+      "url": "https://wisepelican.com/"
+    },
+    "embedding_text": "\n        Project: WisePelican (Mavric)\n        Description: Innovative platform for creating customizable real estate postcards with a focus on performance and seamless user experience.\n        Technologies: AngularJS, Node.js, MongoDB, Stripe, FreshBooks, PostHog, ChiliFX, AWS, AWS Cognito, AWS S3, AWS Lambda, AWS CloudFormation, AWS CloudFront, OpenAI, OpenAI Agents SDK\n        Category: Frontend, Backend, Full Stack\n        Year: 2024\n        Long Description: WisePelican is a cutting-edge platform designed for real estate professionals to create, customize, and distribute high-quality marketing postcards. Built with AngularJS for a dynamic frontend and Node.js for a scalable backend, the platform integrates MongoDB to manage large datasets efficiently. Users can design postcards using ChiliFX for advanced template customization, ensuring brand consistency. The platform emphasizes performance, with optimized rendering for quick previews and seamless editing. Monetization is streamlined via Stripe for secure payment processing and FreshBooks for automated invoicing and accounting. PostHog provides robust analytics, enabling users to track engagement and refine campaigns. Ideal for realtors and agencies, WisePelican simplifies marketing workflows while delivering measurable ROI through data-driven insights.\n      ",
+    "search_keywords": [
+      "wisepelican (mavric)",
+      "frontend",
+      "backend",
+      "full stack",
+      "angularjs",
+      "node.js",
+      "mongodb",
+      "stripe",
+      "freshbooks",
+      "posthog",
+      "chilifx",
+      "aws",
+      "aws cognito",
+      "aws s3",
+      "aws lambda",
+      "aws cloudformation",
+      "aws cloudfront",
+      "openai",
+      "openai agents sdk",
+      "project",
+      "work",
+      "portfolio",
+      "development",
+      "application",
+      "website",
+      "app"
+    ]
+  },
+  {
+    "id": "project_1",
+    "type": "project",
+    "title": "Linus Analytics (Mavric)",
+    "content": "Linus Analytics revolutionizes metal scrap management with a multi-tenant cloud platform that integrates AWS IoT-enabled weighing machines for real-time data capture. Built on Next.js for a responsive frontend and Node.js for backend logic, the system uses PostgreSQL to handle transactional data and customer records securely. Tenants can generate digital receipts, monitor collection trends, and process payments through AWS Cognito-secured dashboards. Material UI ensures an intuitive interface, while AWS services (EC2, S3, Lambda) guarantee scalability and uptime. The platform offers granular analytics for waste reduction and operational efficiency, making it indispensable for recyclers and industrial clients.",
+    "summary": "A multi-tenant cloud-based system for metal scrap collection integrates IoT weighing machines to capture real-time weight data, generate receipts, and manage transactions securely. Tenants can access analytics, manage customers, and process payments through a scalable, cloud- based platform.",
+    "tags": [
+      "Backend",
+      "Full Stack",
+      "Frontend",
+      "Next.js",
+      "Node.js",
+      "PostgreSQL",
+      "AWS",
+      "AWS Cognito",
+      "AWS IoT"
+    ],
+    "metadata": {
+      "year": 2023,
+      "category": [
+        "Backend",
+        "Full Stack",
+        "Frontend"
+      ],
+      "technologies": [
+        "Next.js",
+        "Node.js",
+        "PostgreSQL",
+        "AWS",
+        "AWS Cognito",
+        "AWS IoT"
+      ],
+      "url": "https://linusanalytics.com/"
+    },
+    "embedding_text": "\n        Project: Linus Analytics (Mavric)\n        Description: A multi-tenant cloud-based system for metal scrap collection integrates IoT weighing machines to capture real-time weight data, generate receipts, and manage transactions securely. Tenants can access analytics, manage customers, and process payments through a scalable, cloud- based platform.\n        Technologies: Next.js, Node.js, PostgreSQL, AWS, AWS Cognito, AWS IoT\n        Category: Backend, Full Stack, Frontend\n        Year: 2023\n        Long Description: Linus Analytics revolutionizes metal scrap management with a multi-tenant cloud platform that integrates AWS IoT-enabled weighing machines for real-time data capture. Built on Next.js for a responsive frontend and Node.js for backend logic, the system uses PostgreSQL to handle transactional data and customer records securely. Tenants can generate digital receipts, monitor collection trends, and process payments through AWS Cognito-secured dashboards. Material UI ensures an intuitive interface, while AWS services (EC2, S3, Lambda) guarantee scalability and uptime. The platform offers granular analytics for waste reduction and operational efficiency, making it indispensable for recyclers and industrial clients.\n      ",
+    "search_keywords": [
+      "linus analytics (mavric)",
+      "backend",
+      "full stack",
+      "frontend",
+      "next.js",
+      "node.js",
+      "postgresql",
+      "aws",
+      "aws cognito",
+      "aws iot",
+      "project",
+      "work",
+      "portfolio",
+      "development",
+      "application",
+      "website",
+      "app"
+    ]
+  },
+  {
+    "id": "project_2",
+    "type": "project",
+    "title": "Table Cloth (Devigital Systems)",
+    "content": "Table Cloth is a SaaS solution empowering private equity firms to measure and report Environmental, Social, and Governance (ESG) metrics. The React.js frontend delivers a dashboard-driven experience, while Node.js and PostgreSQL handle complex data aggregation and reporting. Material UI components enable drag-and-drop customization of KPIs and compliance frameworks. Hosted on AWS, the platform ensures GDPR-compliant data storage and role-based access controls. Investors leverage Table Cloth to automate ESG audits, visualize impact metrics, and align with global sustainability standards, streamlining stakeholder communication.",
+    "summary": "SaaS platform to help investors capture and report the impact of their investments. The application empowers Private Equity world to measure and manage ESG at scale, quickly and accurately.",
+    "tags": [
+      "Frontend",
+      "Backend",
+      "Full Stack",
+      "React",
+      "Node.js",
+      "PostgreSQL",
+      "AWS",
+      "Material UI",
+      "Stripe",
+      "NestJS",
+      "Next.js"
+    ],
+    "metadata": {
+      "year": 2022,
+      "category": [
+        "Frontend",
+        "Backend",
+        "Full Stack"
+      ],
+      "technologies": [
+        "React",
+        "Node.js",
+        "PostgreSQL",
+        "AWS",
+        "Material UI",
+        "Stripe",
+        "NestJS",
+        "Next.js"
+      ],
+      "url": "https://about.tablecloth.io/"
+    },
+    "embedding_text": "\n        Project: Table Cloth (Devigital Systems)\n        Description: SaaS platform to help investors capture and report the impact of their investments. The application empowers Private Equity world to measure and manage ESG at scale, quickly and accurately.\n        Technologies: React, Node.js, PostgreSQL, AWS, Material UI, Stripe, NestJS, Next.js\n        Category: Frontend, Backend, Full Stack\n        Year: 2022\n        Long Description: Table Cloth is a SaaS solution empowering private equity firms to measure and report Environmental, Social, and Governance (ESG) metrics. The React.js frontend delivers a dashboard-driven experience, while Node.js and PostgreSQL handle complex data aggregation and reporting. Material UI components enable drag-and-drop customization of KPIs and compliance frameworks. Hosted on AWS, the platform ensures GDPR-compliant data storage and role-based access controls. Investors leverage Table Cloth to automate ESG audits, visualize impact metrics, and align with global sustainability standards, streamlining stakeholder communication.\n      ",
+    "search_keywords": [
+      "table cloth (devigital systems)",
+      "frontend",
+      "backend",
+      "full stack",
+      "react",
+      "node.js",
+      "postgresql",
+      "aws",
+      "material ui",
+      "stripe",
+      "nestjs",
+      "next.js",
+      "project",
+      "work",
+      "portfolio",
+      "development",
+      "application",
+      "website",
+      "app"
+    ]
+  },
+  {
+    "id": "project_3",
+    "type": "project",
+    "title": "Ecommerce Store",
+    "content": "A modern e-commerce platform built with Next.js 13 for server-side rendering and Sanity CMS for headless content management. The frontend uses Tailwind CSS for a sleek, mobile-first design, while React-Redux manages cart and user states. Stripe integration ensures PCI-compliant checkout flows, and PostgreSQL stores product catalogs and order histories. Features include dynamic product filtering, wishlists, and real-time inventory updates. Ideal for small businesses, this store balances aesthetics with functionality, offering a scalable foundation for online retail.",
+    "summary": "Dynamic ecommerce website featuring Next.js 13, Sanity CMS, React-Redux, and secure Stripe payment integration.",
+    "tags": [
+      "Frontend",
+      "Full Stack",
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "Stripe",
+      "PostgreSQL"
+    ],
+    "metadata": {
+      "year": 2023,
+      "category": [
+        "Frontend",
+        "Full Stack"
+      ],
+      "technologies": [
+        "Next.js",
+        "React",
+        "Tailwind CSS",
+        "Stripe",
+        "PostgreSQL"
+      ],
+      "url": "https://ecommernce-store.vercel.app/"
+    },
+    "embedding_text": "\n        Project: Ecommerce Store\n        Description: Dynamic ecommerce website featuring Next.js 13, Sanity CMS, React-Redux, and secure Stripe payment integration.\n        Technologies: Next.js, React, Tailwind CSS, Stripe, PostgreSQL\n        Category: Frontend, Full Stack\n        Year: 2023\n        Long Description: A modern e-commerce platform built with Next.js 13 for server-side rendering and Sanity CMS for headless content management. The frontend uses Tailwind CSS for a sleek, mobile-first design, while React-Redux manages cart and user states. Stripe integration ensures PCI-compliant checkout flows, and PostgreSQL stores product catalogs and order histories. Features include dynamic product filtering, wishlists, and real-time inventory updates. Ideal for small businesses, this store balances aesthetics with functionality, offering a scalable foundation for online retail.\n      ",
+    "search_keywords": [
+      "ecommerce store",
+      "frontend",
+      "full stack",
+      "next.js",
+      "react",
+      "tailwind css",
+      "stripe",
+      "postgresql",
+      "project",
+      "work",
+      "portfolio",
+      "development",
+      "application",
+      "website",
+      "app"
+    ]
+  },
+  {
+    "id": "project_4",
+    "type": "project",
+    "title": "Multimodal AI Design Agent Team",
+    "content": "A Streamlit application providing comprehensive design analysis using a team of specialized AI agents powered by Google's Gemini model. Features three specialized agents: Visual Design Agent (evaluates design elements, patterns, color schemes, typography, and visual hierarchy), UX Analysis Agent (assesses user flows, interaction patterns, usability, and accessibility), and Market Analysis Agent (provides market insights, competitor analysis, and positioning recommendations). Supports multiple analysis types, comparative analysis with competitor designs, customizable focus areas, context-aware insights, real-time processing with progress indicators, and structured actionable output.",
+    "summary": "Multi-agent UI/UX analysis system with Visual Design, UX, and Market Analysis agents powered by Gemini.",
+    "tags": [
+      "AI",
+      "Frontend",
+      "Gemini Multimodal",
+      "Multi-Agent System",
+      "Streamlit",
+      "UX Analysis",
+      "Design Analysis",
+      "Competitor Analysis"
+    ],
+    "metadata": {
+      "year": 2024,
+      "category": [
+        "AI",
+        "Frontend"
+      ],
+      "technologies": [
+        "Gemini Multimodal",
+        "Streamlit",
+        "Python",
+        "Multi-Agent Architecture"
+      ],
+      "url": "https://hammad-ul-hasan-design-agent-n9hbhalkq7zyqxxgbakgnv.streamlit.app/"
+    },
+    "embedding_text": "\n        Project: Multimodal AI Design Agent Team\n        Description: Multi-agent UI/UX analysis system with Visual Design, UX, and Market Analysis agents powered by Gemini.\n        Technologies: Gemini Multimodal, Streamlit, Python, Multi-Agent Architecture\n        Category: AI, Frontend\n        Year: 2024\n        Long Description: A Streamlit application providing comprehensive design analysis using a team of specialized AI agents powered by Google's Gemini model. Features three specialized agents: Visual Design Agent (evaluates design elements, patterns, color schemes, typography, and visual hierarchy), UX Analysis Agent (assesses user flows, interaction patterns, usability, and accessibility), and Market Analysis Agent (provides market insights, competitor analysis, and positioning recommendations). Supports multiple analysis types, comparative analysis with competitor designs, customizable focus areas, context-aware insights, real-time processing with progress indicators, and structured actionable output.\n      ",
+    "search_keywords": [
+      "multimodal ai design agent team",
+      "ai",
+      "frontend",
+      "gemini multimodal",
+      "streamlit",
+      "multi-agent",
+      "ux analysis",
+      "visual design",
+      "market analysis",
+      "competitor analysis",
+      "design evaluation",
+      "user experience",
+      "project",
+      "work",
+      "portfolio",
+      "development",
+      "application",
+      "website",
+      "app"
+    ]
+  },
+  {
+    "id": "project_5",
+    "type": "project",
+    "title": "AI Image Generator",
+    "content": "Leveraging OpenAI's DALL-E API, this tool generates high-quality images from text prompts using Next.js 13 and Server Actions for efficient API calls. Tailwind CSS creates a minimalist interface, allowing users to download or share creations seamlessly. Rate-limiting and caching optimize cost and performance. Use cases range from marketing content to artistic inspiration, showcasing the potential of AI in creative industries.",
+    "summary": "Dynamic image generation tool powered by OpenAI API, offering efficient and creative content creation features.",
+    "tags": [
+      "AI",
+      "Frontend",
+      "Next.js",
+      "OpenAI API",
+      "Tailwind CSS",
+      "Server Actions"
+    ],
+    "metadata": {
+      "year": 2023,
+      "category": [
+        "AI",
+        "Frontend"
+      ],
+      "technologies": [
+        "Next.js",
+        "OpenAI API",
+        "Tailwind CSS",
+        "Server Actions"
+      ],
+      "url": "https://open-ai-image-generation-rho.vercel.app/"
+    },
+    "embedding_text": "\n        Project: AI Image Generator\n        Description: Dynamic image generation tool powered by OpenAI API, offering efficient and creative content creation features.\n        Technologies: Next.js, OpenAI API, Tailwind CSS, Server Actions\n        Category: AI, Frontend\n        Year: 2023\n        Long Description: Leveraging OpenAI's DALL-E API, this tool generates high-quality images from text prompts using Next.js 13 and Server Actions for efficient API calls. Tailwind CSS creates a minimalist interface, allowing users to download or share creations seamlessly. Rate-limiting and caching optimize cost and performance. Use cases range from marketing content to artistic inspiration, showcasing the potential of AI in creative industries.\n      ",
+    "search_keywords": [
+      "ai image generator",
+      "ai",
+      "frontend",
+      "next.js",
+      "openai api",
+      "tailwind css",
+      "server actions",
+      "project",
+      "work",
+      "portfolio",
+      "development",
+      "application",
+      "website",
+      "app"
+    ]
+  },
+  {
+    "id": "project_6",
+    "type": "project",
+    "title": "2FA Authentication",
+    "content": "A secure authentication system implementing two-factor authentication (2FA) via NextAuth.js and MongoDB. The Next.js frontend integrates Shadcn UI components for a polished user experience, while Resend handles email/SMS OTP delivery. Backend logic enforces session management and role-based access, with Vercel ensuring zero-downtime deployment. This project demonstrates modern security practices, including encryption for sensitive data and rate-limiting to prevent brute-force attacks. Ideal for applications requiring heightened user verification.",
+    "summary": "2FA Authentication with NextAuth and monogodb database.",
+    "tags": [
+      "Backend",
+      "Full Stack",
+      "Frontend",
+      "Next.js",
+      "Node.js",
+      "MongoDB",
+      "Shadcn",
+      "Resend"
+    ],
+    "metadata": {
+      "year": 2024,
+      "category": [
+        "Backend",
+        "Full Stack",
+        "Frontend"
+      ],
+      "technologies": [
+        "Next.js",
+        "Node.js",
+        "MongoDB",
+        "Shadcn",
+        "Resend"
+      ],
+      "url": "https://mern-auths-2-fa.vercel.app/"
+    },
+    "embedding_text": "\n        Project: 2FA Authentication\n        Description: 2FA Authentication with NextAuth and monogodb database.\n        Technologies: Next.js, Node.js, MongoDB, Shadcn, Resend\n        Category: Backend, Full Stack, Frontend\n        Year: 2024\n        Long Description: A secure authentication system implementing two-factor authentication (2FA) via NextAuth.js and MongoDB. The Next.js frontend integrates Shadcn UI components for a polished user experience, while Resend handles email/SMS OTP delivery. Backend logic enforces session management and role-based access, with Vercel ensuring zero-downtime deployment. This project demonstrates modern security practices, including encryption for sensitive data and rate-limiting to prevent brute-force attacks. Ideal for applications requiring heightened user verification.\n      ",
+    "search_keywords": [
+      "2fa authentication",
+      "backend",
+      "full stack",
+      "frontend",
+      "next.js",
+      "node.js",
+      "mongodb",
+      "shadcn",
+      "resend",
+      "project",
+      "work",
+      "portfolio",
+      "development",
+      "application",
+      "website",
+      "app"
+    ]
+  },
+  {
+    "id": "project_7",
+    "type": "project",
+    "title": "AI Financial Assistant",
+    "content": "A Streamlit-powered web app that uses OpenAI's Assistants API to analyze financial documents, generate reports, and answer queries. Features include PDF text extraction, trend forecasting, and interactive chat. Deployed on Streamlit Cloud, it's tailored for finance professionals seeking AI-driven insights without coding.",
+    "summary": "Advanced financial assistant using AI for insights, PDF analysis, and interactive financial management.",
+    "tags": [
+      "AI",
+      "Backend",
+      "Streamlit",
+      "OpenAI API",
+      "Assistants API"
+    ],
+    "metadata": {
+      "year": 2024,
+      "category": [
+        "AI",
+        "Backend"
+      ],
+      "technologies": [
+        "Streamlit",
+        "OpenAI API",
+        "Assistants API"
+      ],
+      "url": "https://aifinancial-panaverse.streamlit.app/"
+    },
+    "embedding_text": "\n        Project: AI Financial Assistant\n        Description: Advanced financial assistant using AI for insights, PDF analysis, and interactive financial management.\n        Technologies: Streamlit, OpenAI API, Assistants API\n        Category: AI, Backend\n        Year: 2024\n        Long Description: A Streamlit-powered web app that uses OpenAI's Assistants API to analyze financial documents, generate reports, and answer queries. Features include PDF text extraction, trend forecasting, and interactive chat. Deployed on Streamlit Cloud, it's tailored for finance professionals seeking AI-driven insights without coding.\n      ",
+    "search_keywords": [
+      "ai financial assistant",
+      "ai",
+      "backend",
+      "streamlit",
+      "openai api",
+      "assistants api",
+      "project",
+      "work",
+      "portfolio",
+      "development",
+      "application",
+      "website",
+      "app"
+    ]
+  },
+  {
+    "id": "project_8",
+    "type": "project",
+    "title": "Panaverse DAO",
+    "content": "A community hub for blockchain and Web3 education, built with Next.js 13 and Chakra UI. The site features course listings, event calendars, and resource libraries. ISR (Incremental Static Regeneration) ensures fast loading, while Markdown-powered blogs keep content dynamic.",
+    "summary": "Comprehensive website for the Panaverse community, showcasing courses and community-related information.",
+    "tags": [
+      "Frontend",
+      "Open Source",
+      "Next.js",
+      "Chakra UI"
+    ],
+    "metadata": {
+      "year": 2022,
+      "category": [
+        "Frontend",
+        "Open Source"
+      ],
+      "technologies": [
+        "Next.js",
+        "Chakra UI"
+      ],
+      "url": "https://panaverse-website.vercel.app/"
+    },
+    "embedding_text": "\n        Project: Panaverse DAO\n        Description: Comprehensive website for the Panaverse community, showcasing courses and community-related information.\n        Technologies: Next.js, Chakra UI\n        Category: Frontend, Open Source\n        Year: 2022\n        Long Description: A community hub for blockchain and Web3 education, built with Next.js 13 and Chakra UI. The site features course listings, event calendars, and resource libraries. ISR (Incremental Static Regeneration) ensures fast loading, while Markdown-powered blogs keep content dynamic.\n      ",
+    "search_keywords": [
+      "panaverse dao",
+      "frontend",
+      "open source",
+      "next.js",
+      "chakra ui",
+      "project",
+      "work",
+      "portfolio",
+      "development",
+      "application",
+      "website",
+      "app"
+    ]
+  },
+  {
+    "id": "project_9",
+    "type": "project",
+    "title": "MetaVerse",
+    "content": "A promotional website for metaverse enthusiasts, combining Next.js 13 and Tailwind CSS for responsive design. Interactive sections explain VR/AR concepts, supported by parallax scrolling and embedded demos. Optimized for SEO to attract developers and investors.",
+    "summary": "Informative website for Metaverse enthusiasts, offering resources and insights about virtual environments.",
+    "tags": [
+      "Frontend",
+      "Next.js",
+      "Tailwind CSS"
+    ],
+    "metadata": {
+      "year": 2022,
+      "category": [
+        "Frontend"
+      ],
+      "technologies": [
+        "Next.js",
+        "Tailwind CSS"
+      ],
+      "url": "https://metaverse-website-mu.vercel.app/"
+    },
+    "embedding_text": "\n        Project: MetaVerse\n        Description: Informative website for Metaverse enthusiasts, offering resources and insights about virtual environments.\n        Technologies: Next.js, Tailwind CSS\n        Category: Frontend\n        Year: 2022\n        Long Description: A promotional website for metaverse enthusiasts, combining Next.js 13 and Tailwind CSS for responsive design. Interactive sections explain VR/AR concepts, supported by parallax scrolling and embedded demos. Optimized for SEO to attract developers and investors.\n      ",
+    "search_keywords": [
+      "metaverse",
+      "frontend",
+      "next.js",
+      "tailwind css",
+      "project",
+      "work",
+      "portfolio",
+      "development",
+      "application",
+      "website",
+      "app"
+    ]
+  },
+  {
+    "id": "project_10",
+    "type": "project",
+    "title": "Advent TMC",
+    "content": "A corporate WordPress site for a Dubai-based consultancy, featuring custom PHP plugins for client portals and MySQL-driven project case studies. The design emphasizes trust and expertise, with multilingual support and GDPR-compliant contact forms.",
+    "summary": "Complete business website designed for a professional consulting firm based in Dubai.",
+    "tags": [
+      "Frontend",
+      "Backend",
+      "WordPress",
+      "PHP",
+      "MySQL"
+    ],
+    "metadata": {
+      "year": 2023,
+      "category": [
+        "Frontend",
+        "Backend"
+      ],
+      "technologies": [
+        "WordPress",
+        "PHP",
+        "MySQL"
+      ],
+      "url": "https://adventmc.com/"
+    },
+    "embedding_text": "\n        Project: Advent TMC\n        Description: Complete business website designed for a professional consulting firm based in Dubai.\n        Technologies: WordPress, PHP, MySQL\n        Category: Frontend, Backend\n        Year: 2023\n        Long Description: A corporate WordPress site for a Dubai-based consultancy, featuring custom PHP plugins for client portals and MySQL-driven project case studies. The design emphasizes trust and expertise, with multilingual support and GDPR-compliant contact forms.\n      ",
+    "search_keywords": [
+      "advent tmc",
+      "frontend",
+      "backend",
+      "wordpress",
+      "php",
+      "mysql",
+      "project",
+      "work",
+      "portfolio",
+      "development",
+      "application",
+      "website",
+      "app"
+    ]
+  },
+  {
+    "id": "project_11",
+    "type": "project",
+    "title": "Car Rent",
+    "content": "A Next.js car rental marketplace with PostgreSQL for inventory management and Tailwind CSS for UI. Users filter cars by price, fuel type, or location, while owners list vehicles via authenticated dashboards. NextAuth secures transactions, and ISR ensures real-time availability updates.",
+    "summary": "Platform to easily rent a car or list your car for renting with secure transactions and user-friendly design.",
+    "tags": [
+      "Frontend",
+      "Full Stack",
+      "Next.js",
+      "PostgreSQL",
+      "Tailwind CSS"
+    ],
+    "metadata": {
+      "year": 2023,
+      "category": [
+        "Frontend",
+        "Full Stack"
+      ],
+      "technologies": [
+        "Next.js",
+        "PostgreSQL",
+        "Tailwind CSS"
+      ],
+      "url": "https://cars-showcase-hammad-ul-hasan.vercel.app/"
+    },
+    "embedding_text": "\n        Project: Car Rent\n        Description: Platform to easily rent a car or list your car for renting with secure transactions and user-friendly design.\n        Technologies: Next.js, PostgreSQL, Tailwind CSS\n        Category: Frontend, Full Stack\n        Year: 2023\n        Long Description: A Next.js car rental marketplace with PostgreSQL for inventory management and Tailwind CSS for UI. Users filter cars by price, fuel type, or location, while owners list vehicles via authenticated dashboards. NextAuth secures transactions, and ISR ensures real-time availability updates.\n      ",
+    "search_keywords": [
+      "car rent",
+      "frontend",
+      "full stack",
+      "next.js",
+      "postgresql",
+      "tailwind css",
+      "project",
+      "work",
+      "portfolio",
+      "development",
+      "application",
+      "website",
+      "app"
+    ]
+  },
+  {
+    "id": "project_12",
+    "type": "project",
+    "title": "Sanity Portfolio",
+    "content": "A portfolio CMS powered by Sanity Studio, allowing content updates via a headless backend. React.js renders projects dynamically, with Tailwind animations enhancing interactivity. Features include SEO-friendly metadata and dark mode.",
+    "summary": "Dynamic portfolio website built with React and Sanity Studio for personalized content management.",
+    "tags": [
+      "Frontend",
+      "React",
+      "Sanity",
+      "Tailwind CSS"
+    ],
+    "metadata": {
+      "year": 2023,
+      "category": [
+        "Frontend"
+      ],
+      "technologies": [
+        "React",
+        "Sanity",
+        "Tailwind CSS"
+      ],
+      "url": "https://project-professional-portfolio-hammad.vercel.app/"
+    },
+    "embedding_text": "\n        Project: Sanity Portfolio\n        Description: Dynamic portfolio website built with React and Sanity Studio for personalized content management.\n        Technologies: React, Sanity, Tailwind CSS\n        Category: Frontend\n        Year: 2023\n        Long Description: A portfolio CMS powered by Sanity Studio, allowing content updates via a headless backend. React.js renders projects dynamically, with Tailwind animations enhancing interactivity. Features include SEO-friendly metadata and dark mode.\n      ",
+    "search_keywords": [
+      "sanity portfolio",
+      "frontend",
+      "react",
+      "sanity",
+      "tailwind css",
+      "project",
+      "work",
+      "portfolio",
+      "development",
+      "application",
+      "website",
+      "app"
+    ]
+  },
+  {
+    "id": "project_13",
+    "type": "project",
+    "title": "Notion Project With Admin Side",
+    "content": "A React admin dashboard integrating Notion API to manage content databases. Chakra UI provides a clean interface for CRUD operations, while Next.js handles ISG (Incremental Static Generation) for public pages. Ideal for teams using Notion as a headless CMS.",
+    "summary": "API integration project with admin-side functionality using React and Notion API.",
+    "tags": [
+      "Full Stack",
+      "React",
+      "Chakra UI",
+      "Notion API"
+    ],
+    "metadata": {
+      "year": 2020,
+      "category": [
+        "Full Stack"
+      ],
+      "technologies": [
+        "React",
+        "Chakra UI",
+        "Notion API"
+      ],
+      "url": ""
+    },
+    "embedding_text": "\n        Project: Notion Project With Admin Side\n        Description: API integration project with admin-side functionality using React and Notion API.\n        Technologies: React, Chakra UI, Notion API\n        Category: Full Stack\n        Year: 2020\n        Long Description: A React admin dashboard integrating Notion API to manage content databases. Chakra UI provides a clean interface for CRUD operations, while Next.js handles ISG (Incremental Static Generation) for public pages. Ideal for teams using Notion as a headless CMS.\n      ",
+    "search_keywords": [
+      "notion project with admin side",
+      "full stack",
+      "react",
+      "chakra ui",
+      "notion api",
+      "project",
+      "work",
+      "portfolio",
+      "development",
+      "application",
+      "website",
+      "app"
+    ]
+  },
+  {
+    "id": "project_14",
+    "type": "project",
+    "title": "Gemini Invoice Q&A Chatbot",
+    "content": "An intelligent application that leverages Google Generative AI (Gemini) to analyze uploaded invoice images and answer user questions about their content. Demonstrates AI integration for practical real-world applications like invoice processing. Uses Google Generative AI to process images and provide contextual answers to user queries. Features include real-time image analysis, contextual Q&A about invoice details (amounts, dates, vendor information), intuitive Streamlit interface, and environment-based API key management. Built with Python 3.12.8, Streamlit framework, and google-generativeai library.",
+    "summary": "Intelligent invoice analyzer using Google Gemini AI for image processing and contextual Q&A.",
+    "tags": [
+      "AI",
+      "Backend",
+      "Open Source",
+      "Google Generative AI (Gemini)",
+      "Streamlit",
+      "Python",
+      "Image Processing",
+      "Invoice Processing",
+      "Document Analysis"
+    ],
+    "metadata": {
+      "year": 2024,
+      "category": [
+        "AI",
+        "Backend",
+        "Open Source"
+      ],
+      "technologies": [
+        "Google Generative AI (Gemini)",
+        "Streamlit",
+        "Python",
+        "Image Processing"
+      ],
+      "url": "https://invoice-tracker-app-hammad.streamlit.app/"
+    },
+    "embedding_text": "\n        Project: Gemini Invoice Q&A Chatbot\n        Description: Intelligent invoice analyzer using Google Gemini AI for image processing and contextual Q&A.\n        Technologies: Google Generative AI (Gemini), Streamlit, Python, Image Processing\n        Category: AI, Backend, Open Source\n        Year: 2024\n        Long Description: An intelligent application that leverages Google Generative AI (Gemini) to analyze uploaded invoice images and answer user questions about their content. Demonstrates AI integration for practical real-world applications like invoice processing. Uses Google Generative AI to process images and provide contextual answers to user queries. Features include real-time image analysis, contextual Q&A about invoice details (amounts, dates, vendor information), intuitive Streamlit interface, and environment-based API key management.\n      ",
+    "search_keywords": [
+      "gemini invoice q&a chatbot",
+      "ai",
+      "backend",
+      "open source",
+      "google generative ai",
+      "gemini",
+      "streamlit",
+      "python",
+      "invoice processing",
+      "image analysis",
+      "document analysis",
+      "ocr",
+      "project",
+      "work",
+      "portfolio",
+      "development",
+      "application",
+      "website",
+      "app"
+    ]
+  },
+  {
+    "id": "project_15",
+    "type": "project",
+    "title": "AI Health & Fitness Planner Agent",
+    "content": "A personalized health and fitness AI agent powered by Agno AI framework and Google Gemini. Features two specialized agents: Health Agent (diet advice specialist) and Fitness Agent (workout advice specialist). Generates personalized dietary plans including breakfast, lunch, dinner, and snacks with important considerations like hydration, electrolytes, and fiber intake. Supports various dietary preferences: Keto, Vegetarian, Low Carb, etc. Provides customized exercise routines based on fitness goals covering warm-ups, main workouts, and cool-downs. Includes actionable fitness tips, progress tracking advice, and interactive Q&A for follow-up questions about plans.",
+    "summary": "Multi-agent health/fitness planner with specialized Diet and Workout agents using Agno AI and Gemini.",
+    "tags": [
+      "AI",
+      "Open Source",
+      "Agno AI",
+      "Python",
+      "Gemini",
+      "Health Agent",
+      "Fitness Agent",
+      "Diet Planning",
+      "Workout Planning",
+      "Streamlit"
+    ],
+    "metadata": {
+      "year": 2024,
+      "category": [
+        "AI",
+        "Open Source"
+      ],
+      "technologies": [
+        "Agno AI",
+        "Python",
+        "Google Gemini",
+        "Streamlit"
+      ],
+      "url": "https://ai-health-fitness-hammad.streamlit.app/"
+    },
+    "embedding_text": "\n        Project: AI Health & Fitness Planner Agent\n        Description: Multi-agent health/fitness planner with specialized Diet and Workout agents using Agno AI and Gemini.\n        Technologies: Agno AI, Python, Google Gemini, Streamlit\n        Category: AI, Open Source\n        Year: 2024\n        Long Description: A personalized health and fitness AI agent powered by Agno AI framework and Google Gemini. Features two specialized agents: Health Agent (diet advice specialist) and Fitness Agent (workout advice specialist). Generates personalized dietary plans including breakfast, lunch, dinner, and snacks with important considerations like hydration, electrolytes, and fiber intake. Supports various dietary preferences: Keto, Vegetarian, Low Carb, etc. Provides customized exercise routines based on fitness goals covering warm-ups, main workouts, and cool-downs. Includes actionable fitness tips, progress tracking advice, and interactive Q&A for follow-up questions.\n      ",
+    "search_keywords": [
+      "ai health fitness planner agent",
+      "ai",
+      "open source",
+      "agno ai",
+      "python",
+      "gemini",
+      "health agent",
+      "fitness agent",
+      "diet planning",
+      "workout planning",
+      "meal plan",
+      "exercise routine",
+      "keto",
+      "vegetarian",
+      "nutrition",
+      "project",
+      "work",
+      "portfolio",
+      "development",
+      "application",
+      "website",
+      "app"
+    ]
+  },
+  {
+    "id": "project_16",
+    "type": "project",
+    "title": "AI Real Estate Agent",
+    "content": "An AI-powered property search and market analysis agent using Firecrawl's Extract endpoint and Agno AI framework. Automates property discovery across multiple real estate websites. Features Smart Property Search (finds 3-6 properties matching criteria), Location Analysis (price trends, rental yield analysis, investment potential assessment, top performing areas), AI-Powered Recommendations (Gemini models for structured analysis), and customizable search filters (city, property type - Flat/Individual House, category - Residential/Commercial, budget in Crores). Provides user-friendly Streamlit interface with expandable result sections and secure session-based API key storage.",
+    "summary": "AI property search & market analysis agent with Firecrawl web scraping and Gemini AI recommendations.",
+    "tags": [
+      "AI",
+      "Full Stack",
+      "Open Source",
+      "Firecrawl",
+      "Gemini AI",
+      "Streamlit",
+      "Real Estate",
+      "Property Search",
+      "Market Analysis",
+      "Agno AI",
+      "Web Scraping"
+    ],
+    "metadata": {
+      "year": 2024,
+      "category": [
+        "AI",
+        "Full Stack",
+        "Open Source"
+      ],
+      "technologies": [
+        "Firecrawl",
+        "Gemini AI",
+        "Agno AI",
+        "Streamlit",
+        "Python"
+      ],
+      "url": "https://ai-real-estate-agent-hammad.streamlit.app/"
+    },
+    "embedding_text": "\n        Project: AI Real Estate Agent\n        Description: AI property search & market analysis agent with Firecrawl web scraping and Gemini AI recommendations.\n        Technologies: Firecrawl, Gemini AI, Agno AI, Streamlit, Python\n        Category: AI, Full Stack, Open Source\n        Year: 2024\n        Long Description: An AI-powered property search and market analysis agent using Firecrawl's Extract endpoint and Agno AI framework. Automates property discovery across multiple real estate websites. Features Smart Property Search (finds 3-6 properties matching criteria), Location Analysis (price trends, rental yield analysis, investment potential assessment, top performing areas), AI-Powered Recommendations (Gemini models for structured analysis), and customizable search filters. Provides user-friendly Streamlit interface.\n      ",
+    "search_keywords": [
+      "ai real estate agent",
+      "ai",
+      "full stack",
+      "open source",
+      "firecrawl",
+      "gemini ai",
+      "agno ai",
+      "streamlit",
+      "property search",
+      "market analysis",
+      "real estate",
+      "rental yield",
+      "investment",
+      "price trends",
+      "web scraping",
+      "project",
+      "work",
+      "portfolio",
+      "development",
+      "application",
+      "website",
+      "app"
+    ]
+  },
+  {
+    "id": "project_17",
+    "type": "project",
+    "title": "Gemini LLM QA Chatbot",
+    "content": "An interactive conversational AI application using Google Generative AI (Gemini) for real-time Q&A. Features Real-Time Responses (fast and accurate answers via Gemini LLM), Session Chat History (tracks conversation during session), Interactive UI (simple and clean interface), and is easily extensible for various use cases. Built with Python 3.12.8, Streamlit framework, google-generativeai library, and dotenv for environment management. Provides user-friendly interface for seamless communication with an advanced LLM.",
+    "summary": "Interactive conversational AI chatbot with session history powered by Google Gemini LLM.",
+    "tags": [
+      "AI",
+      "Frontend",
+      "Gemini LLM",
+      "Streamlit",
+      "Session Management",
+      "Chatbot",
+      "Conversational AI",
+      "Python"
+    ],
+    "metadata": {
+      "year": 2024,
+      "category": [
+        "AI",
+        "Frontend"
+      ],
+      "technologies": [
+        "Gemini LLM",
+        "Streamlit",
+        "Python",
+        "Google Generative AI"
+      ],
+      "url": "https://chatapp-gemini-hammad.streamlit.app/"
+    },
+    "embedding_text": "\n        Project: Gemini LLM QA Chatbot\n        Description: Interactive conversational AI chatbot with session history powered by Google Gemini LLM.\n        Technologies: Gemini LLM, Streamlit, Python, Google Generative AI\n        Category: AI, Frontend\n        Year: 2024\n        Long Description: An interactive conversational AI application using Google Generative AI (Gemini) for real-time Q&A. Features Real-Time Responses (fast and accurate answers via Gemini LLM), Session Chat History (tracks conversation during session), Interactive UI (simple and clean interface), and is easily extensible for various use cases. Provides user-friendly interface for seamless communication with an advanced LLM.\n      ",
+    "search_keywords": [
+      "gemini llm qa chatbot",
+      "ai",
+      "frontend",
+      "gemini llm",
+      "streamlit",
+      "session management",
+      "chatbot",
+      "conversational ai",
+      "python",
+      "google generative ai",
+      "real-time",
+      "q&a",
+      "project",
+      "work",
+      "portfolio",
+      "development",
+      "application",
+      "website",
+      "app"
+    ]
+  },
+  {
+    "id": "project_18",
+    "type": "project",
+    "title": "Chat with Multiple PDFs using RAG & Gemini",
+    "content": "A powerful AI-driven document analysis tool using Retrieval-Augmented Generation (RAG) to enhance PDF interactions. Integrates FAISS for efficient semantic search and Google Gemini LLM for intelligent responses. Features include: upload multiple PDF files, extract and process text from documents, session-based chat history for continuous interaction, context-specific Q&A with detailed answers, high-quality accurate responses via Gemini LLM. Built with Python 3.12.8, Streamlit, LangChain, FAISS vector database, models/embedding-001 for embeddings, PyPDF2 for PDF extraction. Ideal for research, business reports, and technical documentation analysis.",
+    "summary": "RAG-powered multi-PDF chat application with FAISS semantic search and Gemini LLM responses.",
+    "tags": [
+      "AI",
+      "Backend",
+      "RAG",
+      "FAISS",
+      "Gemini LLM",
+      "LangChain",
+      "PDF Processing",
+      "Document Analysis",
+      "Semantic Search",
+      "Streamlit"
+    ],
+    "metadata": {
+      "year": 2024,
+      "category": [
+        "AI",
+        "Backend"
+      ],
+      "technologies": [
+        "RAG",
+        "FAISS",
+        "Gemini LLM",
+        "LangChain",
+        "Streamlit",
+        "PyPDF2"
+      ],
+      "url": "https://pdfchat-app-rag-hammad.streamlit.app/"
+    },
+    "embedding_text": "\n        Project: Chat with Multiple PDFs using RAG & Gemini\n        Description: RAG-powered multi-PDF chat application with FAISS semantic search and Gemini LLM responses.\n        Technologies: RAG, FAISS, Gemini LLM, LangChain, Streamlit, PyPDF2\n        Category: AI, Backend\n        Year: 2024\n        Long Description: A powerful AI-driven document analysis tool using Retrieval-Augmented Generation (RAG) to enhance PDF interactions. Integrates FAISS for efficient semantic search and Google Gemini LLM for intelligent responses. Features include: upload multiple PDF files, extract and process text from documents, session-based chat history for continuous interaction, context-specific Q&A with detailed answers. Ideal for research, business reports, and technical documentation analysis.\n      ",
+    "search_keywords": [
+      "chat with multiple pdfs using rag gemini",
+      "ai",
+      "backend",
+      "rag",
+      "retrieval augmented generation",
+      "faiss",
+      "gemini llm",
+      "langchain",
+      "pdf processing",
+      "document analysis",
+      "semantic search",
+      "streamlit",
+      "pypdf2",
+      "embeddings",
+      "vector database",
+      "project",
+      "work",
+      "portfolio",
+      "development",
+      "application",
+      "website",
+      "app"
+    ]
+  },
+  {
+    "id": "experience_0",
+    "type": "experience",
+    "title": "Full Stack Engineer",
+    "content": "Designed and deployed Agentic AI systems for autonomous decision-making and task execution, leveraging AWS infrastructure for scalable AI workloads. Managed AWS infrastructure including EC2, S3, Lambda, and CloudFormation, ensuring high availability and cost optimization for production environments. Develop & maintain dynamic, responsive web apps prioritizing user experience & client requirements. Architected and optimized front-end user interfaces with React/Next.js, boosting performance by 30% and enhancing user engagement. Developed robust Node.js back-end APIs, handling data modeling and ensuring secure integration with third-party services. Resolved IoT-related issues that reduced processing times by 40%, collaborating closely with hardware teams to ensure data accuracy and reliability. Implemented essential cloud integration (AWS for file storage, email notifications, etc.) in collaboration with a DevOps team, gaining moderate experience in production deployments. Designed and deployed Agentic AI systems for autonomous decision-making and task execution, leveraging AWS infrastructure for scalable AI workloads. Managed AWS infrastructure including EC2, S3, Lambda, and CloudFormation, ensuring high availability and cost optimization for production environments. Led agile ceremonies (stand-ups, sprint planning), coordinating across teams to deliver features on schedule and improve cross-functional collaboration. Mentored junior developers, improving team efficiency and reducing onboarding time by 40%.",
+    "summary": "Full Stack Engineer at Mavric",
+    "tags": [
+      "Full Stack Engineer",
+      "Mavric",
+      "experience",
+      "work",
+      "job"
+    ],
+    "metadata": {
+      "company": "Mavric",
+      "duration": "October 2024 - Present",
+      "position": "Full Stack Engineer"
+    },
+    "embedding_text": "\n        Position: Full Stack Engineer\n        Company: Mavric\n        Duration: October 2024 - Present\n        Responsibilities: Designed and deployed Agentic AI systems for autonomous decision-making and task execution, leveraging AWS infrastructure for scalable AI workloads. Managed AWS infrastructure including EC2, S3, Lambda, and CloudFormation, ensuring high availability and cost optimization for production environments. Develop & maintain dynamic, responsive web apps prioritizing user experience & client requirements. Architected and optimized front-end user interfaces with React/Next.js, boosting performance by 30% and enhancing user engagement. Developed robust Node.js back-end APIs, handling data modeling and ensuring secure integration with third-party services. Resolved IoT-related issues that reduced processing times by 40%, collaborating closely with hardware teams to ensure data accuracy and reliability. Implemented essential cloud integration (AWS for file storage, email notifications, etc.) in collaboration with a DevOps team, gaining moderate experience in production deployments. Designed and deployed Agentic AI systems for autonomous decision-making and task execution, leveraging AWS infrastructure for scalable AI workloads. Managed AWS infrastructure including EC2, S3, Lambda, and CloudFormation, ensuring high availability and cost optimization for production environments. Led agile ceremonies (stand-ups, sprint planning), coordinating across teams to deliver features on schedule and improve cross-functional collaboration. Mentored junior developers, improving team efficiency and reducing onboarding time by 40%.\n      ",
+    "search_keywords": [
+      "full stack engineer",
+      "mavric",
+      "experience",
+      "work",
+      "job",
+      "employment",
+      "career",
+      "position",
+      "role"
+    ]
+  },
+  {
+    "id": "experience_1",
+    "type": "experience",
+    "title": "Learning Support Mentor",
+    "content": "Delivered comprehensive instruction on the latest web technologies, Generative AI, and Agent AI solutions, ensuring students gain both theoretical knowledge and practical, hands-on skills. Led engaging, hands-on training sessions that encouraged active learning, real-world problem-solving, and Agent AI scenario exploration. Guided students through practical implementations, addressing inquiries and fostering a collaborative learning environment that integrates Agent AI use cases. Supported learners in tackling complex concepts and challenges in Agent AI, bridging theoretical foundations with real-world applications. Contributed to continuously updating and enhancing course materials, aligning content with rapidly evolving trends in web development, Generative AI, and Agent AI.",
+    "summary": "Learning Support Mentor at PIAIC",
+    "tags": [
+      "Learning Support Mentor",
+      "PIAIC",
+      "experience",
+      "work",
+      "job"
+    ],
+    "metadata": {
+      "company": "PIAIC",
+      "duration": "February 2023 - Present",
+      "position": "Learning Support Mentor"
+    },
+    "embedding_text": "\n        Position: Learning Support Mentor\n        Company: PIAIC\n        Duration: February 2023 - Present\n        Responsibilities: Delivered comprehensive instruction on the latest web technologies, Generative AI, and Agent AI solutions, ensuring students gain both theoretical knowledge and practical, hands-on skills. Led engaging, hands-on training sessions that encouraged active learning, real-world problem-solving, and Agent AI scenario exploration. Guided students through practical implementations, addressing inquiries and fostering a collaborative learning environment that integrates Agent AI use cases. Supported learners in tackling complex concepts and challenges in Agent AI, bridging theoretical foundations with real-world applications. Contributed to continuously updating and enhancing course materials, aligning content with rapidly evolving trends in web development, Generative AI, and Agent AI.\n      ",
+    "search_keywords": [
+      "learning support mentor",
+      "piaic",
+      "experience",
+      "work",
+      "job",
+      "employment",
+      "career",
+      "position",
+      "role"
+    ]
+  },
+  {
+    "id": "experience_2",
+    "type": "experience",
+    "title": "Software Engineer",
+    "content": "Engineered a B2B SaaS platform (React/Node.js/PostgreSQL) handling 200K+ monthly transactions,optimizing database indexing to reduce query times by 45%. Enhanced Node.js back-end services to support scalable API endpoints, improving response times by ~25% and streamlining data flow for critical business operations. Integrated basic AWS offerings (EC2, Cognito) ,third-party APIs (Stripe, HubSpot) for payment processing and CRM, improving user retention by 20% through seamless UX flows. Conducted code reviews and mentored junior developers on best practices in JavaScript/TypeScript, raising overall team proficiency. Implemented TDD/BDD approaches for key features, significantly reducing bugs in production and boosting confidence in rapid iterations.",
+    "summary": "Software Engineer at Devigital Systems",
+    "tags": [
+      "Software Engineer",
+      "Devigital Systems",
+      "experience",
+      "work",
+      "job"
+    ],
+    "metadata": {
+      "company": "Devigital Systems",
+      "duration": "February 2021 - October 2024",
+      "position": "Software Engineer"
+    },
+    "embedding_text": "\n        Position: Software Engineer\n        Company: Devigital Systems\n        Duration: February 2021 - October 2024\n        Responsibilities: Engineered a B2B SaaS platform (React/Node.js/PostgreSQL) handling 200K+ monthly transactions,optimizing database indexing to reduce query times by 45%. Enhanced Node.js back-end services to support scalable API endpoints, improving response times by ~25% and streamlining data flow for critical business operations. Integrated basic AWS offerings (EC2, Cognito) ,third-party APIs (Stripe, HubSpot) for payment processing and CRM, improving user retention by 20% through seamless UX flows. Conducted code reviews and mentored junior developers on best practices in JavaScript/TypeScript, raising overall team proficiency. Implemented TDD/BDD approaches for key features, significantly reducing bugs in production and boosting confidence in rapid iterations.\n      ",
+    "search_keywords": [
+      "software engineer",
+      "devigital systems",
+      "experience",
+      "work",
+      "job",
+      "employment",
+      "career",
+      "position",
+      "role"
+    ]
+  },
+  {
+    "id": "experience_3",
+    "type": "experience",
+    "title": "React Native Developer",
+    "content": "Introduced agile methodologies and development best practices to division to enhance product development. Design Mobile Application UI. Improving software functionalities and fixing bugs. Implementing optimization techniques to improve functionality and speed.",
+    "summary": "React Native Developer at SoftCircles",
+    "tags": [
+      "React Native Developer",
+      "SoftCircles",
+      "experience",
+      "work",
+      "job"
+    ],
+    "metadata": {
+      "company": "SoftCircles",
+      "duration": "October 2020 - February 2021",
+      "position": "React Native Developer"
+    },
+    "embedding_text": "\n        Position: React Native Developer\n        Company: SoftCircles\n        Duration: October 2020 - February 2021\n        Responsibilities: Introduced agile methodologies and development best practices to division to enhance product development. Design Mobile Application UI. Improving software functionalities and fixing bugs. Implementing optimization techniques to improve functionality and speed.\n      ",
+    "search_keywords": [
+      "react native developer",
+      "softcircles",
+      "experience",
+      "work",
+      "job",
+      "employment",
+      "career",
+      "position",
+      "role"
+    ]
+  },
+  {
+    "id": "experience_4",
+    "type": "experience",
+    "title": "Web Developer Intern",
+    "content": "Contributed to front-end development efforts in a small, agile team, implementing responsive layouts and ensuring cross-browser compatibility. Resolved priority bugs to improve performance and user engagement, receiving commendations for quick turnaround times.",
+    "summary": "Web Developer Intern at Interns Spark",
+    "tags": [
+      "Web Developer Intern",
+      "Interns Spark",
+      "experience",
+      "work",
+      "job"
+    ],
+    "metadata": {
+      "company": "Interns Spark",
+      "duration": "August 2020 - October 2020",
+      "position": "Web Developer Intern"
+    },
+    "embedding_text": "\n        Position: Web Developer Intern\n        Company: Interns Spark\n        Duration: August 2020 - October 2020\n        Responsibilities: Contributed to front-end development efforts in a small, agile team, implementing responsive layouts and ensuring cross-browser compatibility. Resolved priority bugs to improve performance and user engagement, receiving commendations for quick turnaround times.\n      ",
+    "search_keywords": [
+      "web developer intern",
+      "interns spark",
+      "experience",
+      "work",
+      "job",
+      "employment",
+      "career",
+      "position",
+      "role"
+    ]
+  },
+  {
+    "id": "experience_5",
+    "type": "experience",
+    "title": "Java Developer",
+    "content": "Applied knowledge of Javafx scripting to supplement Java development. Participated in requirements gathering and design development meetings. Participated in performance analysis, design, development and testing.",
+    "summary": "Java Developer at ILUMAS CUI",
+    "tags": [
+      "Java Developer",
+      "ILUMAS CUI",
+      "experience",
+      "work",
+      "job"
+    ],
+    "metadata": {
+      "company": "ILUMAS CUI",
+      "duration": "September 2019 - August 2020",
+      "position": "Java Developer"
+    },
+    "embedding_text": "\n        Position: Java Developer\n        Company: ILUMAS CUI\n        Duration: September 2019 - August 2020\n        Responsibilities: Applied knowledge of Javafx scripting to supplement Java development. Participated in requirements gathering and design development meetings. Participated in performance analysis, design, development and testing.\n      ",
+    "search_keywords": [
+      "java developer",
+      "ilumas cui",
+      "experience",
+      "work",
+      "job",
+      "employment",
+      "career",
+      "position",
+      "role"
+    ]
+  },
+  {
+    "id": "skills_frontend",
+    "type": "skill",
+    "title": "Frontend Technologies",
+    "content": "HTML 5, CSS, Javascript, Typescript, ReactJs, Tailwind Css",
+    "summary": "Expertise in frontend technologies",
+    "tags": [
+      "Frontend",
+      "skills",
+      "technologies",
+      "expertise"
+    ],
+    "metadata": {
+      "category": [
+        "Frontend"
+      ],
+      "technologies": [
+        "HTML 5",
+        "CSS",
+        "Javascript",
+        "Typescript",
+        "ReactJs",
+        "Tailwind Css"
+      ]
+    },
+    "embedding_text": "\n          Frontend Technologies: HTML 5, CSS, Javascript, Typescript, ReactJs, Tailwind Css\n          Category: Frontend\n          Expertise Level: Advanced\n        ",
+    "search_keywords": [
+      "frontend",
+      "skills",
+      "technologies",
+      "expertise",
+      "proficient",
+      "knowledge",
+      "html 5",
+      "css",
+      "javascript",
+      "typescript",
+      "reactjs",
+      "tailwind css"
+    ]
+  },
+  {
+    "id": "skills_backend",
+    "type": "skill",
+    "title": "Backend Technologies",
+    "content": "NestJs, Python, Python",
+    "summary": "Expertise in backend technologies",
+    "tags": [
+      "Backend",
+      "skills",
+      "technologies",
+      "expertise"
+    ],
+    "metadata": {
+      "category": [
+        "Backend"
+      ],
+      "technologies": [
+        "NestJs",
+        "Python",
+        "Python"
+      ]
+    },
+    "embedding_text": "\n          Backend Technologies: NestJs, Python, Python\n          Category: Backend\n          Expertise Level: Advanced\n        ",
+    "search_keywords": [
+      "backend",
+      "skills",
+      "technologies",
+      "expertise",
+      "proficient",
+      "knowledge",
+      "nestjs",
+      "python",
+      "python"
+    ]
+  },
+  {
+    "id": "skills_database",
+    "type": "skill",
+    "title": "Database Technologies",
+    "content": "PostgresQL, Mongodb, MySQL",
+    "summary": "Expertise in database technologies",
+    "tags": [
+      "Database",
+      "skills",
+      "technologies",
+      "expertise"
+    ],
+    "metadata": {
+      "category": [
+        "Database"
+      ],
+      "technologies": [
+        "PostgresQL",
+        "Mongodb",
+        "MySQL"
+      ]
+    },
+    "embedding_text": "\n          Database Technologies: PostgresQL, Mongodb, MySQL\n          Category: Database\n          Expertise Level: Advanced\n        ",
+    "search_keywords": [
+      "database",
+      "skills",
+      "technologies",
+      "expertise",
+      "proficient",
+      "knowledge",
+      "postgresql",
+      "mongodb",
+      "mysql"
+    ]
+  },
+  {
+    "id": "skills_cloud",
+    "type": "skill",
+    "title": "Cloud Technologies",
+    "content": "AWS Infra, AWS Cognito, Cloudflare, Firebase, Netlify, Vercel, Firebase",
+    "summary": "Expertise in cloud technologies",
+    "tags": [
+      "Cloud",
+      "skills",
+      "technologies",
+      "expertise"
+    ],
+    "metadata": {
+      "category": [
+        "Cloud"
+      ],
+      "technologies": [
+        "AWS Infra",
+        "AWS Cognito",
+        "Cloudflare",
+        "Firebase",
+        "Netlify",
+        "Vercel",
+        "Firebase"
+      ]
+    },
+    "embedding_text": "\n          Cloud Technologies: AWS Infra, AWS Cognito, Cloudflare, Firebase, Netlify, Vercel, Firebase\n          Category: Cloud\n          Expertise Level: Advanced\n        ",
+    "search_keywords": [
+      "cloud",
+      "skills",
+      "technologies",
+      "expertise",
+      "proficient",
+      "knowledge",
+      "aws infra",
+      "aws cognito",
+      "cloudflare",
+      "firebase",
+      "netlify",
+      "vercel",
+      "firebase"
+    ]
+  },
+  {
+    "id": "skills_ai/ml",
+    "type": "skill",
+    "title": "AI/ML Technologies",
+    "content": "Chatgpt, OpenAI, Tailwind Css, OpenAI Agents SDK, OpenAI, LangChain, FAISS, Gemini AI",
+    "summary": "Expertise in ai/ml technologies",
+    "tags": [
+      "AI/ML",
+      "skills",
+      "technologies",
+      "expertise"
+    ],
+    "metadata": {
+      "category": [
+        "AI/ML"
+      ],
+      "technologies": [
+        "Chatgpt",
+        "OpenAI",
+        "Tailwind Css",
+        "OpenAI Agents SDK",
+        "OpenAI",
+        "LangChain",
+        "FAISS",
+        "Gemini AI"
+      ]
+    },
+    "embedding_text": "\n          AI/ML Technologies: Chatgpt, OpenAI, Tailwind Css, OpenAI Agents SDK, OpenAI, LangChain, FAISS, Gemini AI\n          Category: AI/ML\n          Expertise Level: Advanced\n        ",
+    "search_keywords": [
+      "ai/ml",
+      "skills",
+      "technologies",
+      "expertise",
+      "proficient",
+      "knowledge",
+      "chatgpt",
+      "openai",
+      "tailwind css",
+      "openai agents sdk",
+      "openai",
+      "langchain",
+      "faiss",
+      "gemini ai"
+    ]
+  },
+  {
+    "id": "skills_tools",
+    "type": "skill",
+    "title": "Tools Technologies",
+    "content": "Docker, Github, Postman, Git, Figma",
+    "summary": "Expertise in tools technologies",
+    "tags": [
+      "Tools",
+      "skills",
+      "technologies",
+      "expertise"
+    ],
+    "metadata": {
+      "category": [
+        "Tools"
+      ],
+      "technologies": [
+        "Docker",
+        "Github",
+        "Postman",
+        "Git",
+        "Figma"
+      ]
+    },
+    "embedding_text": "\n          Tools Technologies: Docker, Github, Postman, Git, Figma\n          Category: Tools\n          Expertise Level: Advanced\n        ",
+    "search_keywords": [
+      "tools",
+      "skills",
+      "technologies",
+      "expertise",
+      "proficient",
+      "knowledge",
+      "docker",
+      "github",
+      "postman",
+      "git",
+      "figma"
+    ]
+  },
+  {
+    "id": "service_0",
+    "type": "service",
+    "title": "Frontend Precision",
+    "content": "Crafting responsive and intuitive user interfaces with modern frameworks and best practices. Specializing in creating seamless user experiences that drive engagement.",
+    "summary": "Frontend Precision",
+    "tags": [
+      "Frontend Precision",
+      "service",
+      "offering",
+      "expertise"
+    ],
+    "metadata": {
+      "category": [
+        "Frontend Precision"
+      ]
+    },
+    "embedding_text": "\n        Service: Frontend Precision\n        Description: Crafting responsive and intuitive user interfaces with modern frameworks and best practices. Specializing in creating seamless user experiences that drive engagement.\n        Expertise Area: Frontend Precision\n      ",
+    "search_keywords": [
+      "frontend precision",
+      "service",
+      "offering",
+      "expertise",
+      "specialization",
+      "capability"
+    ]
+  },
+  {
+    "id": "service_1",
+    "type": "service",
+    "title": "Backend Powerhouse",
+    "content": "Designing scalable and secure server architectures. Expertise in RESTful APIs, database optimization, and microservices development.",
+    "summary": "Backend Powerhouse",
+    "tags": [
+      "Backend Powerhouse",
+      "service",
+      "offering",
+      "expertise"
+    ],
+    "metadata": {
+      "category": [
+        "Backend Powerhouse"
+      ]
+    },
+    "embedding_text": "\n        Service: Backend Powerhouse\n        Description: Designing scalable and secure server architectures. Expertise in RESTful APIs, database optimization, and microservices development.\n        Expertise Area: Backend Powerhouse\n      ",
+    "search_keywords": [
+      "backend powerhouse",
+      "service",
+      "offering",
+      "expertise",
+      "specialization",
+      "capability"
+    ]
+  },
+  {
+    "id": "service_2",
+    "type": "service",
+    "title": "End-to-End Ownership",
+    "content": "Delivering seamless integration between frontend and backend layers, ensuring security, scalability, and maintainability.",
+    "summary": "End-to-End Ownership",
+    "tags": [
+      "End-to-End Ownership",
+      "service",
+      "offering",
+      "expertise"
+    ],
+    "metadata": {
+      "category": [
+        "End-to-End Ownership"
+      ]
+    },
+    "embedding_text": "\n        Service: End-to-End Ownership\n        Description: Delivering seamless integration between frontend and backend layers, ensuring security, scalability, and maintainability.\n        Expertise Area: End-to-End Ownership\n      ",
+    "search_keywords": [
+      "end-to-end ownership",
+      "service",
+      "offering",
+      "expertise",
+      "specialization",
+      "capability"
+    ]
+  },
+  {
+    "id": "service_3",
+    "type": "service",
+    "title": "Agentic AI",
+    "content": "Specializing in autonomous AI agents for complex decision-making and dynamic task execution—crafting intelligent systems that understand, plan, and act to achieve defined goals.",
+    "summary": "Agentic AI",
+    "tags": [
+      "Agentic AI",
+      "service",
+      "offering",
+      "expertise"
+    ],
+    "metadata": {
+      "category": [
+        "Agentic AI"
+      ]
+    },
+    "embedding_text": "\n        Service: Agentic AI\n        Description: Specializing in autonomous AI agents for complex decision-making and dynamic task execution—crafting intelligent systems that understand, plan, and act to achieve defined goals.\n        Expertise Area: Agentic AI\n      ",
+    "search_keywords": [
+      "agentic ai",
+      "service",
+      "offering",
+      "expertise",
+      "specialization",
+      "capability"
+    ]
+  },
+  {
+    "id": "testimonial_0",
+    "type": "testimonial",
+    "title": "Testimonial from Gerasimos Drakontaeidis Dellaportas",
+    "content": "Hammad has shown very promising results in working with a team or in an environment outside his comfort zone. Which is definitely a good thing in a senior developer. Undoubtedly a keeper",
+    "summary": "Recommendation from Gerasimos Drakontaeidis Dellaportas",
+    "tags": [
+      "testimonial",
+      "recommendation",
+      "feedback",
+      "review"
+    ],
+    "metadata": {
+      "author": "Gerasimos Drakontaeidis Dellaportas",
+      "position": "Backend Engineer",
+      "company": "Wise Pelican"
+    },
+    "embedding_text": "\n        Testimonial: Hammad has shown very promising results in working with a team or in an environment outside his comfort zone. Which is definitely a good thing in a senior developer. Undoubtedly a keeper\n        Author: Gerasimos Drakontaeidis Dellaportas\n        Position: Backend Engineer\n        Company: Wise Pelican\n      ",
+    "search_keywords": [
+      "testimonial",
+      "recommendation",
+      "feedback",
+      "review",
+      "gerasimos drakontaeidis dellaportas",
+      "wise pelican"
+    ]
+  },
+  {
+    "id": "testimonial_1",
+    "type": "testimonial",
+    "title": "Testimonial from Syed Junaid",
+    "content": "Hammad is very passionate and has great vision for his work. His focus keeps everything moving smoothly, and makes sure that whatever project he is working on meets the highest standards.",
+    "summary": "Recommendation from Syed Junaid",
+    "tags": [
+      "testimonial",
+      "recommendation",
+      "feedback",
+      "review"
+    ],
+    "metadata": {
+      "author": "Syed Junaid",
+      "position": "Senior Executive Software Engineer",
+      "company": "Upgenics International"
+    },
+    "embedding_text": "\n        Testimonial: Hammad is very passionate and has great vision for his work. His focus keeps everything moving smoothly, and makes sure that whatever project he is working on meets the highest standards.\n        Author: Syed Junaid\n        Position: Senior Executive Software Engineer\n        Company: Upgenics International\n      ",
+    "search_keywords": [
+      "testimonial",
+      "recommendation",
+      "feedback",
+      "review",
+      "syed junaid",
+      "upgenics international"
+    ]
+  },
+  {
+    "id": "testimonial_2",
+    "type": "testimonial",
+    "title": "Testimonial from Muhammad Arqam",
+    "content": "Hammad is one of the best among all people I have ever met and understands complex matters. Hammad is a strong and goal-oriented team player; with every problem, there was a solution",
+    "summary": "Recommendation from Muhammad Arqam",
+    "tags": [
+      "testimonial",
+      "recommendation",
+      "feedback",
+      "review"
+    ],
+    "metadata": {
+      "author": "Muhammad Arqam",
+      "position": "Principal Software Engineer",
+      "company": "Tkxel"
+    },
+    "embedding_text": "\n        Testimonial: Hammad is one of the best among all people I have ever met and understands complex matters. Hammad is a strong and goal-oriented team player; with every problem, there was a solution\n        Author: Muhammad Arqam\n        Position: Principal Software Engineer\n        Company: Tkxel\n      ",
+    "search_keywords": [
+      "testimonial",
+      "recommendation",
+      "feedback",
+      "review",
+      "muhammad arqam",
+      "tkxel"
+    ]
+  },
+  {
+    "id": "testimonial_3",
+    "type": "testimonial",
+    "title": "Testimonial from Muhammad Afzaal",
+    "content": "I know Hammad as a hard working and very serious team player. Hammad is a great networker, and certainly can get my full recommendation.",
+    "summary": "Recommendation from Muhammad Afzaal",
+    "tags": [
+      "testimonial",
+      "recommendation",
+      "feedback",
+      "review"
+    ],
+    "metadata": {
+      "author": "Muhammad Afzaal",
+      "position": "Senior Software Engineer",
+      "company": "Tkxel"
+    },
+    "embedding_text": "\n        Testimonial: I know Hammad as a hard working and very serious team player. Hammad is a great networker, and certainly can get my full recommendation.\n        Author: Muhammad Afzaal\n        Position: Senior Software Engineer\n        Company: Tkxel\n      ",
+    "search_keywords": [
+      "testimonial",
+      "recommendation",
+      "feedback",
+      "review",
+      "muhammad afzaal",
+      "tkxel"
+    ]
+  },
+  {
+    "id": "testimonial_4",
+    "type": "testimonial",
+    "title": "Testimonial from Arslan Mushtaq",
+    "content": "Hammad is a learning and working hard person. Working alone with him made me learn a few things. He thinks clear and solves the given problem accordingly. I will always recommend him as a React Native Developer.",
+    "summary": "Recommendation from Arslan Mushtaq",
+    "tags": [
+      "testimonial",
+      "recommendation",
+      "feedback",
+      "review"
+    ],
+    "metadata": {
+      "author": "Arslan Mushtaq",
+      "position": "Technical Lead",
+      "company": "Amega"
+    },
+    "embedding_text": "\n        Testimonial: Hammad is a learning and working hard person. Working alone with him made me learn a few things. He thinks clear and solves the given problem accordingly. I will always recommend him as a React Native Developer.\n        Author: Arslan Mushtaq\n        Position: Technical Lead\n        Company: Amega\n      ",
+    "search_keywords": [
+      "testimonial",
+      "recommendation",
+      "feedback",
+      "review",
+      "arslan mushtaq",
+      "amega"
+    ]
+  },
+  {
+    "id": "testimonial_5",
+    "type": "testimonial",
+    "title": "Testimonial from Lisa Wang",
+    "content": "I've never met a web developer who truly cares about their clients' success like Hammad does.",
+    "summary": "Recommendation from Lisa Wang",
+    "tags": [
+      "testimonial",
+      "recommendation",
+      "feedback",
+      "review"
+    ],
+    "metadata": {
+      "author": "Lisa Wang",
+      "position": "Game Developer",
+      "company": "Raven Interactive"
+    },
+    "embedding_text": "\n        Testimonial: I've never met a web developer who truly cares about their clients' success like Hammad does.\n        Author: Lisa Wang\n        Position: Game Developer\n        Company: Raven Interactive\n      ",
+    "search_keywords": [
+      "testimonial",
+      "recommendation",
+      "feedback",
+      "review",
+      "lisa wang",
+      "raven interactive"
+    ]
+  },
+  {
+    "id": "award_0",
+    "type": "award",
+    "title": "Google AI Essentials",
+    "content": "Google AI Essentials from Google",
+    "summary": "Google AI Essentials",
+    "tags": [
+      "award",
+      "certification",
+      "achievement",
+      "recognition"
+    ],
+    "metadata": {
+      "provider": "Google",
+      "url": "https://coursera.org/verify/GBB7547JKU8X"
+    },
+    "embedding_text": "\n        Award: Google AI Essentials\n        Provider: Google\n        Link: https://coursera.org/verify/GBB7547JKU8X\n      ",
+    "search_keywords": [
+      "award",
+      "certification",
+      "achievement",
+      "recognition",
+      "google ai essentials",
+      "google"
+    ]
+  },
+  {
+    "id": "award_1",
+    "type": "award",
+    "title": "Generative AI for Everyone",
+    "content": "Generative AI for Everyone from DeepLearning.AI",
+    "summary": "Generative AI for Everyone",
+    "tags": [
+      "award",
+      "certification",
+      "achievement",
+      "recognition"
+    ],
+    "metadata": {
+      "provider": "DeepLearning.AI",
+      "url": "https://www.coursera.org/account/accomplishments/verify/T2RRKXC34SUH"
+    },
+    "embedding_text": "\n        Award: Generative AI for Everyone\n        Provider: DeepLearning.AI\n        Link: https://www.coursera.org/account/accomplishments/verify/T2RRKXC34SUH\n      ",
+    "search_keywords": [
+      "award",
+      "certification",
+      "achievement",
+      "recognition",
+      "generative ai for everyone",
+      "deeplearning.ai"
+    ]
+  },
+  {
+    "id": "award_2",
+    "type": "award",
+    "title": "AWS Fundamentals: Addressing Security Risk",
+    "content": "AWS Fundamentals: Addressing Security Risk from Amazon Web Services",
+    "summary": "AWS Fundamentals: Addressing Security Risk",
+    "tags": [
+      "award",
+      "certification",
+      "achievement",
+      "recognition"
+    ],
+    "metadata": {
+      "provider": "Amazon Web Services",
+      "url": "https://www.coursera.org/account/accomplishments/verify/N665CWVY5Z8P"
+    },
+    "embedding_text": "\n        Award: AWS Fundamentals: Addressing Security Risk\n        Provider: Amazon Web Services\n        Link: https://www.coursera.org/account/accomplishments/verify/N665CWVY5Z8P\n      ",
+    "search_keywords": [
+      "award",
+      "certification",
+      "achievement",
+      "recognition",
+      "aws fundamentals: addressing security risk",
+      "amazon web services"
+    ]
+  },
+  {
+    "id": "award_3",
+    "type": "award",
+    "title": "Industrial IoT on Google Cloud",
+    "content": "Industrial IoT on Google Cloud from Google Cloud",
+    "summary": "Industrial IoT on Google Cloud",
+    "tags": [
+      "award",
+      "certification",
+      "achievement",
+      "recognition"
+    ],
+    "metadata": {
+      "provider": "Google Cloud",
+      "url": "https://www.coursera.org/account/accomplishments/verify/ERNY62S8537C"
+    },
+    "embedding_text": "\n        Award: Industrial IoT on Google Cloud\n        Provider: Google Cloud\n        Link: https://www.coursera.org/account/accomplishments/verify/ERNY62S8537C\n      ",
+    "search_keywords": [
+      "award",
+      "certification",
+      "achievement",
+      "recognition",
+      "industrial iot on google cloud",
+      "google cloud"
+    ]
+  },
+  {
+    "id": "award_4",
+    "type": "award",
+    "title": "Essential Google Cloud Infrastructure: Foundation",
+    "content": "Essential Google Cloud Infrastructure: Foundation from Google Cloud",
+    "summary": "Essential Google Cloud Infrastructure: Foundation",
+    "tags": [
+      "award",
+      "certification",
+      "achievement",
+      "recognition"
+    ],
+    "metadata": {
+      "provider": "Google Cloud",
+      "url": "https://www.coursera.org/account/accomplishments/verify/EUDNUL5MLZ8R"
+    },
+    "embedding_text": "\n        Award: Essential Google Cloud Infrastructure: Foundation\n        Provider: Google Cloud\n        Link: https://www.coursera.org/account/accomplishments/verify/EUDNUL5MLZ8R\n      ",
+    "search_keywords": [
+      "award",
+      "certification",
+      "achievement",
+      "recognition",
+      "essential google cloud infrastructure: foundation",
+      "google cloud"
+    ]
+  },
+  {
+    "id": "award_5",
+    "type": "award",
+    "title": "Google Cloud Fundamentals: Core Infrastructure",
+    "content": "Google Cloud Fundamentals: Core Infrastructure from Google Cloud",
+    "summary": "Google Cloud Fundamentals: Core Infrastructure",
+    "tags": [
+      "award",
+      "certification",
+      "achievement",
+      "recognition"
+    ],
+    "metadata": {
+      "provider": "Google Cloud",
+      "url": "https://www.coursera.org/account/accomplishments/verify/AWCUSJTPTQT8"
+    },
+    "embedding_text": "\n        Award: Google Cloud Fundamentals: Core Infrastructure\n        Provider: Google Cloud\n        Link: https://www.coursera.org/account/accomplishments/verify/AWCUSJTPTQT8\n      ",
+    "search_keywords": [
+      "award",
+      "certification",
+      "achievement",
+      "recognition",
+      "google cloud fundamentals: core infrastructure",
+      "google cloud"
+    ]
+  },
+  {
+    "id": "award_6",
+    "type": "award",
+    "title": "AWS Fundamentals: Going Cloud-Native",
+    "content": "AWS Fundamentals: Going Cloud-Native from Amazon Web Services",
+    "summary": "AWS Fundamentals: Going Cloud-Native",
+    "tags": [
+      "award",
+      "certification",
+      "achievement",
+      "recognition"
+    ],
+    "metadata": {
+      "provider": "Amazon Web Services",
+      "url": "https://www.coursera.org/account/accomplishments/verify/GYHXHJPMBG23"
+    },
+    "embedding_text": "\n        Award: AWS Fundamentals: Going Cloud-Native\n        Provider: Amazon Web Services\n        Link: https://www.coursera.org/account/accomplishments/verify/GYHXHJPMBG23\n      ",
+    "search_keywords": [
+      "award",
+      "certification",
+      "achievement",
+      "recognition",
+      "aws fundamentals: going cloud-native",
+      "amazon web services"
+    ]
+  },
+  {
+    "id": "profile_main",
+    "type": "profile",
+    "title": "Hammad ul Hasan - Senior Software Engineer",
+    "content": "\n      Hammad ul Hasan is a Senior Software Engineer and Full Stack Developer with extensive experience in modern web technologies and AI systems.\n      \n      Current Role: Full Stack Engineer at Mavric (October 2024 - Present)\n      Previous Experience: Software Engineer at Devigital Systems, Learning Support Mentor at PIAIC\n      \n      Key Expertise:\n      - Full Stack Development (React, Next.js, Node.js, Python)\n      - Agentic AI and Generative AI systems\n      - Cloud Infrastructure (AWS, Google Cloud)\n      - Database Management (PostgreSQL, MongoDB)\n      - IoT and Real-time Data Processing\n      - Team Leadership and Mentoring\n      \n      Notable Projects: WisePelican (Real Estate Platform), Linus Analytics (IoT System), Various AI Agents\n      \n      Education: Computer Science background with focus on AI and Web Technologies\n    ",
+    "summary": "Senior Software Engineer specializing in full-stack development and AI systems",
+    "tags": [
+      "profile",
+      "about",
+      "background",
+      "senior",
+      "engineer",
+      "developer"
+    ],
+    "metadata": {
+      "position": "Senior Software Engineer",
+      "company": "Mavric",
+      "duration": "October 2024 - Present"
+    },
+    "embedding_text": "\n      Name: Hammad ul Hasan\n      Title: Senior Software Engineer and Full Stack Developer\n      Current Role: Full Stack Engineer at Mavric\n      Expertise: Full Stack Development, AI Systems, Cloud Infrastructure\n      Key Skills: React, Next.js, Node.js, Python, AWS, PostgreSQL, MongoDB\n      Specializations: Agentic AI, Generative AI, IoT Systems\n      Notable Projects: WisePelican, Linus Analytics, AI Agents\n    ",
+    "search_keywords": [
+      "hammad",
+      "hasan",
+      "senior",
+      "software engineer",
+      "full stack",
+      "developer",
+      "profile",
+      "about",
+      "background"
+    ]
+  }
+]
