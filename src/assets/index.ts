@@ -4,7 +4,6 @@ import backend from "./backend.webp";
 import carHub from "./Car-Hub.webp";
 import close from "./close.svg";
 import coffeNotion from "./coffeNotion.webp";
-import comsats from "./company/comsats.webp";
 import creator from "./creator.webp";
 import css from "./tech/css.webp";
 import designAgent from "./designAgent.webp";
@@ -42,13 +41,11 @@ import panaversity from "./panaversity.webp";
 import powerConcierge from "./powerConcierge.png";
 import powerPM from "./powerPM.png";
 import pdfRag from "./pdfRag.webp";
-import piaic from "./company/piaic.webp";
 import reactjs from "./tech/reactjs.webp";
 import realEstateAgent from "./realEstateAgent.webp";
 import redux from "./tech/redux.webp";
 import signaAdmin from "./signaAdmin.webp";
 import signaCapture from "./SignaCapture.webp";
-import softCircles from "./company/softcircles.webp";
 import stay from "./stay.png";
 import echodrop from "./echodrop.png";
 import touchtight from "./touchtight.png";
@@ -105,9 +102,6 @@ export {
   tailwind,
   typescript,
   threejs,
-  piaic,
-  comsats,
-  softCircles,
   logoPlaceholder,
   devigital,
   allzone,

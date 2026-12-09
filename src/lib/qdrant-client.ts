@@ -138,22 +138,14 @@ export class QdrantManager {
     filter?: any
   ) {
     try {
-      const searchParams: any = {
-        vector: queryEmbedding,
-        limit: limit,
+      const result = await this.client.query(this.collectionName, {
+        query: queryEmbedding,
+        limit,
         with_payload: true,
         with_vector: false,
-      };
-
-      if (filter) {
-        searchParams.filter = filter;
-      }
-
-      const result = await this.client.search(
-        this.collectionName,
-        searchParams
-      );
-      return result;
+        ...(filter ? { filter } : {}),
+      });
+      return result.points;
     } catch (error) {
       console.error("Error searching Qdrant:", error);
       throw error;
@@ -228,7 +220,7 @@ export class QdrantManager {
       return {
         name: this.collectionName,
         pointsCount: info.points_count || 0,
-        vectorsCount: info.vectors_count || 0,
+        vectorsCount: info.indexed_vectors_count || 0,
         segmentsCount: info.segments_count || 0,
         config: info.config,
       };

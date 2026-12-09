@@ -114,7 +114,7 @@ export default function NavBar() {
           {/* Desktop CTA */}
           <div className="hidden lg:flex items-center gap-2 ml-1">
             <a
-              href="/Hammad_ul_Hasan.pdf"
+              href="/Hammad_ul_Hasan.docx"
               download
               className="flex items-center gap-1.5 px-4 py-2 text-xs font-medium text-gray-300 hover:text-white rounded-full hover:bg-white/5 transition-all duration-300"
             >
@@ -194,7 +194,7 @@ export default function NavBar() {
         {/* Mobile CTAs */}
         <div className="mt-6 space-y-3">
           <a
-            href="/Hammad_ul_Hasan.pdf"
+            href="/Hammad_ul_Hasan.docx"
             download
             className="flex items-center justify-center gap-2 w-full px-6 py-4 text-sm font-medium text-white glass-card rounded-xl"
             onClick={() => setMobileMenuOpen(false)}
