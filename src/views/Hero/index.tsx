@@ -20,7 +20,7 @@ const codeLines = [
 ];
 
 const stats = [
-  { value: "7+", label: "Years Experience" },
+  { value: "8+", label: "Years Experience" },
   { value: "15+", label: "Products Shipped" },
   { value: "4", label: "Engineers Mentored" },
 ];

@@ -305,7 +305,7 @@ export class PortfolioDataProcessor {
       type: "profile",
       title: "Hammad ul Hasan - Full Stack JavaScript Engineer",
       content: `
-        Hammad ul Hasan is a Full Stack JavaScript Engineer with 7 years of experience building modern web applications using JavaScript, TypeScript, React, Node, NestJS, and Express.
+        Hammad ul Hasan is a Full Stack JavaScript Engineer with 8+ years of experience building modern web applications using JavaScript, TypeScript, React, Node, NestJS, and Express.
         
         Current Role: Senior Software Engineer at Mavric / Devigital Systems (September 2020 - Present)
         Previous Experience: Software Engineer at AllZone Technologies, Associate Software Engineer at Securehops

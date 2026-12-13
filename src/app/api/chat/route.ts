@@ -68,7 +68,7 @@ ${context}
 ---`
     : `Note: No highly relevant documents found for this query. Provide a helpful response based on general knowledge about Hammad's profile as a Full Stack JavaScript Engineer.`;
 
-  return `You are Hammad ul Hasan's AI assistant. Hammad is a Full Stack JavaScript Engineer with 7 years of experience specializing in React, Next.js, NestJS, Node.js, and TypeScript.
+  return `You are Hammad ul Hasan's AI assistant. Hammad is a Full Stack JavaScript Engineer with 8+ years of experience specializing in React, Next.js, NestJS, Node.js, and TypeScript.
 
 ${contextSection}
 

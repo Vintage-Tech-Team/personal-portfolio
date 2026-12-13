@@ -23,7 +23,7 @@ export const metadata = {
     template: "%s | Hammad ul Hasan",
   },
   description:
-    "Full-stack engineer with 7 years of experience building modern web apps with React, Next.js, NestJS, and TypeScript. Available for remote roles.",
+    "Full-stack engineer with 8+ years of experience building modern web apps with React, Next.js, NestJS, and TypeScript. Available for remote roles.",
   keywords: [
     "hire full stack developer",
     "React developer",
@@ -83,7 +83,7 @@ export const metadata = {
     url: "https://hammadulhasan.com",
     title: "Hammad ul Hasan — Full Stack JavaScript Engineer",
     description:
-      "Full-stack engineer with 7 years of experience building modern web apps with React, Next.js, NestJS, and TypeScript. Available for remote roles.",
+      "Full-stack engineer with 8+ years of experience building modern web apps with React, Next.js, NestJS, and TypeScript. Available for remote roles.",
     siteName: "Hammad ul Hasan Portfolio",
     images: [
       {
@@ -98,7 +98,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Hammad ul Hasan — Full Stack JavaScript Engineer",
     description:
-      "Full-stack engineer with 7 years of experience building modern web apps with React, Next.js, NestJS, and TypeScript. Available for remote roles.",
+      "Full-stack engineer with 8+ years of experience building modern web apps with React, Next.js, NestJS, and TypeScript. Available for remote roles.",
     images: ["/images/seo/twitter-image.jpg"],
     creator: "@hammad3912",
   },

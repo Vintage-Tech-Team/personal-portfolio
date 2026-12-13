@@ -6,7 +6,7 @@ const BASE_URL = "https://hammadulhasan.com";
 export const metadata = {
   title: "Hammad ul Hasan — Full Stack JavaScript Engineer",
   description:
-    "Full-stack engineer with 7 years of experience building modern web apps with React, Next.js, NestJS, and TypeScript. Available for remote roles.",
+    "Full-stack engineer with 8+ years of experience building modern web apps with React, Next.js, NestJS, and TypeScript. Available for remote roles.",
   alternates: {
     canonical: "/",
   },
@@ -33,7 +33,7 @@ const person = {
       "React, Next.js, NestJS, Node.js, TypeScript, PostgreSQL, MongoDB, AWS, GraphQL",
   },
   description:
-    "Full Stack JavaScript Engineer with 7 years of experience building modern web applications using JavaScript, TypeScript, React, Node, NestJS, and Express.",
+    "Full Stack JavaScript Engineer with 8+ years of experience building modern web applications using JavaScript, TypeScript, React, Node, NestJS, and Express.",
   image: `${BASE_URL}/Hammad_ul_Hasan.jpg`,
   worksFor: {
     "@type": "Organization",

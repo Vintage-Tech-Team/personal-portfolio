@@ -15,7 +15,7 @@ interface StatItem {
 const stats: StatItem[] = [
   {
     id: 1,
-    value: 5,
+    value: 8,
     suffix: "+",
     label: "Years Experience",
     icon: Briefcase,

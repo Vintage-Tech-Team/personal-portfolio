@@ -20,7 +20,7 @@ interface ServiceItem {
 
 const STATS = [
   { value: "15+", label: "Projects" },
-  { value: "7+", label: "Years" },
+  { value: "8+", label: "Years" },
 ] as const;
 
 const AI_TERMINAL_LINES = [
@@ -193,7 +193,7 @@ const About = () => {
                 <p>
                   I&apos;m a full-stack engineer based in Lahore, Pakistan, with{" "}
                   <span className="font-semibold text-white">
-                    7 years of experience
+                    8+ years of experience
                   </span>{" "}
                   building modern web applications using JavaScript, TypeScript,
                   React, Node, NestJS, and Express.
